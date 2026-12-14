@@ -8,7 +8,7 @@ This project is a complete **NFT Marketplace** built with **React** and **TypeSc
 
 ---
 
-### 📍 Why this Project?1
+### 📍 Why this Project?
 
 This project was developed as part of the technical selection process for a **Frontend Developer** position at **Jungle Gaming**. The goal was to deliver a production-like marketplace with a premium user experience, solid architecture, and automated tests.
 
